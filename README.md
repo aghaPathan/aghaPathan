@@ -10,3 +10,13 @@ Senior Software Engineer  <br>Senior Data Engineer <br>Designing and Optimising 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=aghaPathan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+---
+
+## CI Status
+
+All PRs are checked for:
+- ✅ Syntax (Python, JS, TS, YAML, JSON, Dockerfile, Shell)
+- ✅ Secrets (No hardcoded credentials)
+- ✅ Security (High-severity vulnerabilities)
+
